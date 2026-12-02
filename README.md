@@ -41,7 +41,7 @@
    ```<br>
 </li>
 <li>
- Ative o ambiente:<br>
+ Ative o ambiente:
 
    ```powershell<br>
    .\.venv\Scripts\Activate.ps1<br>
