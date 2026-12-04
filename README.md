@@ -69,6 +69,7 @@ pip install -r requirements.txt</pre>
     <p>Execute:</p>
     <pre lang="powershell">python main.py</pre>
   </li>
+  <p>Verificar se está selecionada a pasta certa, qlqr coisa muda com cd .\inventario_regional</p>
 </ol>
 
 <p>O arquivo <code>inventario.db</code> será criado (ou atualizado) automaticamente na pasta do projeto na primeira execução.</p>
